@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/HLFinance.API/HLFinance.API.csproj" />
+    <Project Path="src/HLFinance.Application/HLFinance.Application.csproj" />
+    <Project Path="src/HLFinance.Domain/HLFinance.Domain.csproj" />
+    <Project Path="src/HLFinance.Infrastructure/HLFinance.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HLFinance.Tests/HLFinance.Tests.csproj" />
+  </Folder>
+</Solution>
